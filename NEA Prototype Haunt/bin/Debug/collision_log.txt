@@ -1,0 +1,6 @@
+GAME_LOAD CALLED. Form: 4094363, Time: 13/12/2026 16:57:11
+NEW GAME MANAGER: 1
+Manager 1 started. Game form: 4094363
+Manager: 1, Enemy: RedEnemy, Health: 3, Player: (217.5998, 207.9999), Enemy Position: (224, 217.6)
+Manager: 1, Enemy: PurpleEnemy, Health: 2, Player: (416.0004, 262.3998), Enemy Position: (416, 248.7272)
+Manager: 1, Enemy: RedEnemy, Health: 1, Player: (806.4019, 217.5999), Enemy Position: (819.2007, 203.2)

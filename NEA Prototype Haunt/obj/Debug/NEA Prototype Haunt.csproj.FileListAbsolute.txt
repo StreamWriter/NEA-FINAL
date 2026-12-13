@@ -1,0 +1,48 @@
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.exe.config
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.exe
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.pdb
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.AssemblyReference.cache
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Properties.Resources.resources
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.GenerateResource.cache
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.CoreCompileInputs.cache
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.exe
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.pdb
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.exe.config
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Game.resources
+M:\Visual Studio 2022\My Projects\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Main_Menu.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.exe.config
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.exe
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.pdb
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.AssemblyReference.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.exe.config
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Main_Menu.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Properties.Resources.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.GenerateResource.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.CoreCompileInputs.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.exe
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.pdb
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Maze.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.PausedMenu.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\Interop.WMPLib.dll
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.ResolveComReference.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Settings.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.GameResult.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt\NEA Prototype Haunt\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Score.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.AssemblyReference.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.exe.config
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\Interop.WMPLib.dll
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.ResolveComReference.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.GameResult.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.PausedMenu.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Maze.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Main_Menu.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Properties.Resources.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Score.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA_Prototype_Haunt.Settings.resources
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.GenerateResource.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.csproj.CoreCompileInputs.cache
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.exe
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\obj\Debug\NEA Prototype Haunt.pdb
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.exe.config
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.exe
+C:\Users\ellio\source\repos\StreamWriter\NEA-Haunt-Hunt-Project-SCORE\NEA Prototype Haunt\bin\Debug\NEA Prototype Haunt.pdb

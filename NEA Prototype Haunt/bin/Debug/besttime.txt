@@ -1,0 +1,3 @@
+Small:72
+Medium:65
+Large:999
